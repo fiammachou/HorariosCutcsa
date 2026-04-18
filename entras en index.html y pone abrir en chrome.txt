@@ -1,0 +1,8 @@
+tocas botón derecho en inicio.html y pones abrir en chrome 
+
+En este me pedia el numero de coche y si estaba me lo daba sino me mandaba a otro.html y si ponía pagar me llevaba a pagos con toda la información de pagos 
+
+el problema es que si el coche estaba en el rango de 0 a 1000 pero no estaba el pdf me daba error y no me llevaba a otro como debería 4
+
+le cambie el nombre a index porque me lo pedia en GitHub
+
